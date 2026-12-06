@@ -1,5 +1,4 @@
 # "main.py" - точка входа в программу.
-from Repositories.filling import read_file
+from Repositories.generation_text import generate_text_from_console
 
-
-read_file()
+generate_text_from_console()

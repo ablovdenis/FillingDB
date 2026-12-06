@@ -1,6 +1,3 @@
-# Используется только одна таблица "префиксная строка - число вхождений".
-# Число вхождений переведу в вероятности на 3-ем задании (если это вообще потребуется).
-
 from sqlalchemy import CheckConstraint, LargeBinary
 from sqlalchemy.orm import mapped_column, Mapped
 
