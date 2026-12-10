@@ -56,57 +56,57 @@ def symb_to_byte(symb: str) -> int:
   return lst_symb_to_byte[ord_symb]
 
 
-# lst_byte_to_symb: list[str] = [''] * 38
-# lst_byte_to_symb[0] = 'а'
-# lst_byte_to_symb[1] = 'б'
-# lst_byte_to_symb[2] = 'в'
-# lst_byte_to_symb[3] = 'г'
-# lst_byte_to_symb[4] = 'д'
-# lst_byte_to_symb[5] = 'е'
-# lst_byte_to_symb[6] = 'ё'
-# lst_byte_to_symb[7] = 'ж'
-# lst_byte_to_symb[8] = 'з'
-# lst_byte_to_symb[9] = 'и'
-# lst_byte_to_symb[10] = 'й'
-# lst_byte_to_symb[11] = 'к'
-# lst_byte_to_symb[12] = 'л'
-# lst_byte_to_symb[13] = 'м'
-# lst_byte_to_symb[14] = 'н'
-# lst_byte_to_symb[15] = 'о'
-# lst_byte_to_symb[16] = 'п'
-# lst_byte_to_symb[17] = 'р'
-# lst_byte_to_symb[18] = 'с'
-# lst_byte_to_symb[19] = 'т'
-# lst_byte_to_symb[20] = 'у'
-# lst_byte_to_symb[21] = 'ф'
-# lst_byte_to_symb[22] = 'х'
-# lst_byte_to_symb[23] = 'ц'
-# lst_byte_to_symb[24] = 'ч'
-# lst_byte_to_symb[25] = 'ш'
-# lst_byte_to_symb[26] = 'щ'
-# lst_byte_to_symb[27] = 'ъ'
-# lst_byte_to_symb[28] = 'ы'
-# lst_byte_to_symb[29] = 'ь'
-# lst_byte_to_symb[30] = 'э'
-# lst_byte_to_symb[31] = 'ю'
-# lst_byte_to_symb[32] = 'я'
-# lst_byte_to_symb[33] = ' '
-# lst_byte_to_symb[34] = ','
-# lst_byte_to_symb[35] = '.'
-# lst_byte_to_symb[36] = '!'
-# lst_byte_to_symb[37] = '?'
+lst_byte_to_symb: list[str] = [''] * 38
+lst_byte_to_symb[0] = 'а'
+lst_byte_to_symb[1] = 'б'
+lst_byte_to_symb[2] = 'в'
+lst_byte_to_symb[3] = 'г'
+lst_byte_to_symb[4] = 'д'
+lst_byte_to_symb[5] = 'е'
+lst_byte_to_symb[6] = 'ё'
+lst_byte_to_symb[7] = 'ж'
+lst_byte_to_symb[8] = 'з'
+lst_byte_to_symb[9] = 'и'
+lst_byte_to_symb[10] = 'й'
+lst_byte_to_symb[11] = 'к'
+lst_byte_to_symb[12] = 'л'
+lst_byte_to_symb[13] = 'м'
+lst_byte_to_symb[14] = 'н'
+lst_byte_to_symb[15] = 'о'
+lst_byte_to_symb[16] = 'п'
+lst_byte_to_symb[17] = 'р'
+lst_byte_to_symb[18] = 'с'
+lst_byte_to_symb[19] = 'т'
+lst_byte_to_symb[20] = 'у'
+lst_byte_to_symb[21] = 'ф'
+lst_byte_to_symb[22] = 'х'
+lst_byte_to_symb[23] = 'ц'
+lst_byte_to_symb[24] = 'ч'
+lst_byte_to_symb[25] = 'ш'
+lst_byte_to_symb[26] = 'щ'
+lst_byte_to_symb[27] = 'ъ'
+lst_byte_to_symb[28] = 'ы'
+lst_byte_to_symb[29] = 'ь'
+lst_byte_to_symb[30] = 'э'
+lst_byte_to_symb[31] = 'ю'
+lst_byte_to_symb[32] = 'я'
+lst_byte_to_symb[33] = ' '
+lst_byte_to_symb[34] = ','
+lst_byte_to_symb[35] = '.'
+lst_byte_to_symb[36] = '!'
+lst_byte_to_symb[37] = '?'
 
-# def byte_to_symb(arg: bytes) -> str:
-#   return lst_byte_to_symb[arg[0]]
+def byte_to_symb(arg: bytes) -> str:
+  return lst_byte_to_symb[arg[0]]
 
-# def bytes_to_str(arg: bytes) -> str:
-#   result = ''
-#   for b in arg:
-#     result = result + (lst_byte_to_symb[b])
-#   return result
+def bytes_to_str(arg: bytes) -> str:
+  result = ''
+  for b in arg:
+    result = result + (lst_byte_to_symb[b])
+  return result
 
-# def str_to_bytes(arg: str) -> bytes:
-#   barr = bytearray(len(arg))
-#   for i in range(len(arg)):
-#     barr[i] = symb_to_byte(arg[i])
-#   return memoryview(barr).tobytes()
+def str_to_bytes(arg: str) -> bytes:
+  barr = bytearray(len(arg))
+  for i in range(len(arg)):
+    barr[i] = symb_to_byte(arg[i])
+  return memoryview(barr).tobytes()
